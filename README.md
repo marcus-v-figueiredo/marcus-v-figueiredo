@@ -1,16 +1,28 @@
-## Hi there 👋
+Olá! Sou o Marcus Vinicius 
 
-<!--
-**marcus-v-figueiredo/marcus-v-figueiredo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Professor universitário desde 2006, com foco no ensino de programação em cursos de Análise e Desenvolvimento de Sistemas, Engenharia e também para turmas de fora da computação, como Gestão Comercial e Secretariado.
 
-Here are some ideas to get you started:
+Acredito que programar é, antes de tudo, aprender a resolver problemas: entender a situação real, estruturar a lógica e só então escrever o código. É assim que organizo minhas aulas e os materiais deste perfil.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📚 O que eu ensino
+Lógica de Programação e Algoritmos (Python)
+Estruturas de Dados (C++, Java e Python)
+Programação Orientada a Objetos (Java)
+Back End com Java e Spring Boot
+Banco de Dados e SQL (MySQL)
+Desenvolvimento Mobile Android (Kotlin + Jetpack Compose)
+
+
+🛠️ Tecnologias
+
+Python · Java · Spring Boot · Kotlin · Jetpack Compose · C++ · MySQL · HTML/CSS/JavaScript · Git
+
+
+🎓 Formação
+
+Mestre em Física (UFPE) · Tecnólogo em Análise e Desenvolvimento de Sistemas (UniFBV) · Engenheiro Eletrônico (UPE)
+
+
+📫 Contato
+
+LinkedIn · marvinf2002@gmail.com
