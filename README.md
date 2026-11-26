@@ -19,6 +19,7 @@ Python · Java · Spring Boot · Kotlin · Jetpack Compose · C++ · MySQL · HT
 
 
 📌 Projetos em destaque
+
 Fundamentos de Programação com Python: material didático com exemplos e exercícios aplicados a gestão e negócios, do algoritmo ao projeto integrador.
 
 
