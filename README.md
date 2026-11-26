@@ -18,6 +18,10 @@ Desenvolvimento Mobile Android (Kotlin + Jetpack Compose)
 Python · Java · Spring Boot · Kotlin · Jetpack Compose · C++ · MySQL · HTML/CSS/JavaScript · Git
 
 
+📌 Projetos em destaque
+Fundamentos de Programação com Python: material didático com exemplos e exercícios aplicados a gestão e negócios, do algoritmo ao projeto integrador.
+
+
 🎓 Formação
 
 Mestre em Física (UFPE) · Tecnólogo em Análise e Desenvolvimento de Sistemas (UniFBV) · Engenheiro Eletrônico (UPE)
