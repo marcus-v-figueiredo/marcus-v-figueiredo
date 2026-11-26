@@ -25,4 +25,4 @@ Mestre em Física (UFPE) · Tecnólogo em Análise e Desenvolvimento de Sistemas
 
 📫 Contato
 
-LinkedIn · marvinf2002@gmail.com
+[LinkedIn](https://www.linkedin.com/in/marcus-vinicius-almeida-fernandes-de-figueiredo-59044829/) · marvinf2002@gmail.com
